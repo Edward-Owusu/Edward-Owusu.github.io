@@ -212,7 +212,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
       <div class="facts">
         <span><b>CISA</b> certified, ISACA 2026</span>
         <span><b>4+ years</b> in GRC and IT audit</span>
-        <span><b>12</b> open-source security tools</span>
+        <span><b>13</b> open-source security tools</span>
         <span><b>MS</b> Computer Science &amp; Information Systems</span>
       </div>
     </div>
@@ -262,7 +262,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
   <section class="block" id="tools">
     <div class="rail"><b>§ 2</b>Open-source tools</div>
     <div>
-      <h2>Twelve free tools: eleven for organizations that can't afford consultants, one for everyone</h2>
+      <h2>Thirteen free tools: twelve for organizations that can't afford consultants, one for everyone</h2>
       <p class="lede">Each tool is built in Python and Streamlit, runs live in the browser, and is archived on Zenodo with a citable DOI. All of them are free to use and adapt.</p>
       <div class="matrix" role="table" aria-label="Open-source GRC tools">
         <div class="mrow mhead" role="row">
@@ -444,6 +444,7 @@ const tools = [
   { name: "Zero Trust IAM Auditor", fw: "NIST SP 800-207", desc: "Audits identity and access controls against Zero Trust principles and highlights gaps.", demo: "https://zero-trust-iam-auditor.streamlit.app", code: "https://github.com/Edward-Owusu/Zero-trust-iam-auditor", doi: "10.5281/zenodo.23167739" },
   { name: "MFA Compliance Tracker", fw: "Identity / MFA", desc: "Measures MFA coverage and finds users and systems that are out of compliance.", demo: "https://mfa-compliance-tracker.streamlit.app/", code: "https://github.com/Edward-Owusu/mfa-compliance-tracker", doi: "10.5281/zenodo.23171910" },
   { name: "Risk Exception Tracker", fw: "NIST CSF 2.0 / ISO 27001", desc: "Tracks policy exceptions and risk acceptances, and flags the ones that are expired, self-approved or owned by someone who has left.", demo: "https://risk-exception-tracker.streamlit.app/", code: "https://github.com/Edward-Owusu/risk-exception-tracker", doi: "10.5281/zenodo.23615549" },
+  { name: "RiskTrail", fw: "ISO 31000 / NIST CSF 2.0", desc: "A free, self-hosted GRC system of record: risk register with inherent and residual scoring, owners, reviews, leadership PDF report and a full audit trail. Each organization installs its own copy.", demo: "https://risktrail-demo.streamlit.app/", code: "https://github.com/Edward-Owusu/risktrail", doi: "10.5281/zenodo.25579141" },
   { name: "Personal Security Checkup", fw: "CISA Secure Our World / NCSC Cyber Aware", desc: "Lets anyone score their own everyday security habits in five minutes, check whether a password or email has leaked, and download a ranked action plan. No sign-up, nothing stored.", demo: "https://personal-security-checkup.streamlit.app/", code: "https://github.com/Edward-Owusu/personal-security-checkup", doi: "10.5281/zenodo.25568433" }
 ];
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
