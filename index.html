@@ -81,7 +81,8 @@ p { margin: 0; }
 /* Hero */
 .hero { background: var(--hero-bg); color: var(--hero-fg); box-shadow: 0 0 0 100vmax var(--hero-bg); clip-path: inset(0 -100vmax); padding-block: 64px 56px; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 56px; align-items: center; }
 .eyebrow { font-family: var(--font-mono); font-size: var(--step--1); color: var(--gold); letter-spacing: 0.04em; }
-.hero h1 { font-family: var(--font-display); font-weight: 600; font-size: var(--step-4); line-height: 1.04; letter-spacing: -0.01em; margin-top: 14px; }
+.hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.4rem, 3.2vw, 3.6rem); font-size: min(3.6rem, 10cqi); line-height: 1.04; letter-spacing: -0.01em; margin-top: 14px; white-space: nowrap; }
+.hero > div:first-child { container-type: inline-size; }
 .hero .role { font-size: var(--step-1); color: var(--hero-muted); margin-top: 10px; font-weight: 500; }
 .hero .thesis { color: var(--hero-fg); font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: var(--step-2); line-height: 1.35; margin-top: 28px; max-width: 30ch; }
 .ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
@@ -184,7 +185,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
 <body>
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="#top">Edward Owusu <span>, CISA</span></a>
+    <a class="brand" href="#top">Edward Owusu, CISA</a>
     <nav class="nav" aria-label="Sections">
       <a href="#work">What I do</a>
       <a href="#tools">Tools</a>
